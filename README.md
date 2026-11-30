@@ -21,6 +21,12 @@
 
 如果想让页面通过 URL 打开同源文档，或浏览器限制 `file://`，可以把这个目录交给任意静态文件服务器托管。`?doc=<同源相对路径>` 会在通过 HTTP 访问时自动载入文档；`?theme=paper|night` 可以直接指定主题。
 
+## 在线版本
+
+<https://schallophy.github.io/xingjian-reader/>
+
+由 GitHub Pages 托管，`main` 分支根目录即发布内容。`.nojekyll` 让 GitHub 直接原样发布静态文件，不经过 Jekyll 处理。
+
 ## 隐私
 
 - 文件使用 `FileReader` 在浏览器本地读取，不会上传。
